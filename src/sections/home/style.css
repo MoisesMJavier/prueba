@@ -1,0 +1,92 @@
+.appstore-button {
+    align-items: center;
+    justify-content: center;
+    padding: 1px 12px;
+    border: 3px solid rgb(189, 189, 189);
+    background-color: rgb(15, 15, 15);
+    border-radius: 15px;
+    gap: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0px 0px 100px -30px rgb(255, 255, 255);
+  }
+  .appstore-button svg {
+    width: 45px;
+    margin-right: 20px;
+  }
+  .appstore-button svg path {
+    fill: white;
+    transition: all 0.3s;
+  }
+  .button-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    color: white;
+    transition: all 0.3s;
+  }
+  .top-text {
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .bottom-text {
+    font-size: 20px;
+    font-weight: 600;
+  }
+  
+  .appstore-button:hover {
+    background-color: rgb(236, 236, 236);
+    border: 3px solid rgb(138, 138, 138);
+  }
+  .appstore-button:hover .button-text {
+    color: black;
+  }
+  .appstore-button:hover svg path {
+    fill: black;
+  }
+
+  .playstore-button {
+    align-items: center;
+    justify-content: center;
+    padding: 1px 12px;
+    border: 3px solid rgb(189, 189, 189);
+    background-color: rgb(15, 15, 15);
+    border-radius: 15px;
+    gap: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0px 0px 100px -30px rgb(255, 255, 255);
+  }
+  .playstore-button svg {
+    width: 30px;
+    margin-right: 20px;
+  }
+  .playstore-button svg path {
+    transition: all 0.3s;
+  }
+  .playstore-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    color: white;
+    transition: all 0.3s;
+  }
+  .top-text-playstore {
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .bottom-text-playstore {
+    font-size: 20px;
+    font-weight: 600;
+  }
+  
+  .playstore-button:hover {
+    background-color: rgb(236, 236, 236);
+    border: 3px solid rgb(138, 138, 138);
+  }
+  .playstore-button:hover .playstore-text {
+    color: black;
+  }
+  

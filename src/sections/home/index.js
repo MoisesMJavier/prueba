@@ -1,0 +1,10 @@
+export { default as Pago } from './pago';
+export { default as Acerca } from './acerca';
+export { default as Valores } from './valores';
+export { default as Terminos } from './terminos';
+export { default as Oficinas } from './oficinas';
+export { default as Preguntas } from './preguntas';
+export { default as Servicios } from './servicios';
+export { default as Clasificados } from './clasificados';
+export { default as AppComponent } from './app-component';
+export { default as DetalleClasificado } from './detalle-clasificado';
